@@ -11,7 +11,7 @@ rust = { version = "1.100.0", profile = "minimal", components = [
   "clippy",
 ] }
 
-lefthook = "2.2.2"
+lefthook = "2.2.4"
 committed = "1.1.12"
 just = "1.59.0"
 
@@ -19,14 +19,14 @@ typos = "1.52.2"
 taplo = "0.10.0"
 actionlint = "1.7.12"
 shellcheck = "0.11.0"
-zizmor = "1.32.0"
+zizmor = "1.33.1"
 
 # REUSE runs through uvx.
-uv = "0.13.9"
+uv = "0.13.10"
 
-cargo-binstall = "1.27.0"
+cargo-binstall = "1.28.0"
 "cargo:cargo-msrv" = "0.19.6"
-"cargo:cargo-deny" = "0.22.0"
+"cargo:cargo-deny" = "0.22.1"
 "cargo:cargo-hack" = "0.6.46"
 "cargo:cargo-nextest" = "0.9.152"
 "cargo:cargo-public-api" = "0.52.0"
