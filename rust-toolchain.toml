@@ -7,6 +7,6 @@
 # Target checks install thumbv7em-none-eabi and wasm32-unknown-unknown on demand.
 
 [toolchain]
-channel = "1.100.0"
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
 profile = "minimal"
