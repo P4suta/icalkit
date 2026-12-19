@@ -28,9 +28,9 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          version: v2026.12.2
+          version: v2026.12.10
           install_args: rust cargo-binstall cargo:release-plz cargo:cargo-semver-checks
       - name: Check the proposal tools
         run: mise x -- cargo semver-checks --version
